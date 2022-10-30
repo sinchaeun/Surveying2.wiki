@@ -1,8 +1,8 @@
 1. GeopPackage 새 데이터베이스 생성 및 gis_pois_a_free_1 파일 추가 & 재투영  
 <img width="1280" alt="5 6 1 data 재투영" src="https://user-images.githubusercontent.com/112924767/198881200-5f77efa7-4f47-407d-ba24-cbb62ffcfb68.png">  
-2. London_Borough 파일 추가  
-<img width="497" alt="5 6 3 런던 맵 추가 - 1" src="https://user-images.githubusercontent.com/112924767/198881288-7020724e-d47a-4506-b89b-ec413c089726.png">  
-3. 재투영 파일에서 hotel 값만 추출  
+2. London_Borough 파일 추가   
+<img width="497" alt="5 6 3 런던 맵 추가 - 1" src="https://user-images.githubusercontent.com/112924767/198881288-7020724e-d47a-4506-b89b-ec413c089726.png">   
+3. 재투영 파일에서 hotel 값만 추출    
 <img width="1280" alt="호텔 값만 추출" src="https://user-images.githubusercontent.com/112924767/198881337-a5bad38d-502e-48c3-81f4-82749b435787.png">  
 4. hotel 값 추출 데이터를 London Borough 지도 위치에 결합  
 <img width="1280" alt="5 6 4 호텔 값 추출 데이터를 런던 지도에 추출" src="https://user-images.githubusercontent.com/112924767/198881392-163c1599-9340-4384-bbb0-a019d455019c.png">  
